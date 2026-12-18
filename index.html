@@ -1,13 +1,5 @@
-<!doctype html>
-<html lang="bn">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#151515" />
-    <title>SmartBazar — সবকিছু এক বাজারে</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f45a0a"><title>SmartBazar — Buy and Sell Everything</title><link rel="stylesheet" href="/style.css"></head><body>
+<header class="topbar"><a class="brand" href="#"><img src="/assets/smartbazar-logo.webp" alt="SmartBazar logo"><span>SmartBazar</span></a><div class="search"><input id="search" placeholder="Search products, categories..."><button id="searchBtn">Search</button></div><nav><button class="navbtn" id="sellBtn">Sell</button><button class="navbtn" id="ordersBtn">My Orders</button><button class="navbtn cartbtn" id="cartBtn">Cart <b id="cartCount">0</b></button><button class="navbtn" id="accountBtn">Login</button></nav></header>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">WELCOME TO SMARTBAZAR</span><h1>Everything you need.<br><em>All in one place.</em></h1><p>Discover great products from local sellers. Shop smart, trade safe, grow together.</p><button class="primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Explore Products</button></div><div class="hero-logo"><img src="/assets/smartbazar-logo.webp" alt="SmartBazar"></div></section>
+<main><div class="section-head"><div><span class="eyebrow orange">SHOP THE MARKETPLACE</span><h2>Explore Products</h2></div><select id="category"><option>All</option><option>Electronics</option><option>Fashion</option><option>Home & Living</option><option>Beauty</option><option>Sports</option><option>Other</option></select></div><div id="notice" class="notice" hidden></div><div id="products" class="products"><div class="empty">Loading SmartBazar...</div></div><section class="features"><article><b>🛍️</b><h3>Shop Smart</h3><p>Find everyday essentials and more.</p></article><article><b>🛡️</b><h3>Trade Safe</h3><p>Order details and clear status tracking.</p></article><article><b>🤝</b><h3>Grow Together</h3><p>Start selling and reach new customers.</p></article></section></main>
+<footer><img src="/assets/smartbazar-logo.webp" alt=""><p>Buy and Sell Everything in One Place</p><small>© <span id="year"></span> SmartBazar</small></footer><div class="modal" id="modal" aria-hidden="true"><div class="dialog"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div><script src="/app.js"></script></body></html>
